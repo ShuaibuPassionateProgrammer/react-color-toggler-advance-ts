@@ -1,11 +1,8 @@
 import React from "react";
+import ToggleBackgroundColor from "./components/ToggleBackgroundColor";
 
 const App = () => {
-  return (
-    <>
-      <h1>React Colot Toggler advance using TypeScript</h1>
-    </>
-  );
+  return <ToggleBackgroundColor />
 };
 
 export default App;
